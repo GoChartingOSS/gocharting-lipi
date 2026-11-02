@@ -21,7 +21,8 @@ both in plain chat:
 ## Steps
 
 1. Read the whole source and work out what it calculates, draws, alerts on and trades, and which settings it offers.
-2. Look up every Lipi name you plan to use in `references/lang/index.md`, and read `references/lang/ns/<namespace>.md` for each namespace you use.
-3. Write the complete script. A long source needs a long script: convert it section by section if you must, but deliver one complete script.
-4. Run `references/self-check.md`.
-5. Answer as `references/output.md` says, with the converter's header (licence lines from the source are carried over there).
+2. Read `references/lang/map-common.md`. If the source language is listed there, read its map file and apply the note of every row the source uses.
+3. Look up every Lipi name you plan to use in `references/lang/index.md`, and read `references/lang/ns/<namespace>.md` for each namespace you use.
+4. Write the complete script. A long source needs a long script: convert it section by section if you must, but deliver one complete script.
+5. Run `references/self-check.md`.
+6. Answer as `references/output.md` says, with the converter's header (licence lines from the source are carried over there).
